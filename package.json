@@ -1,0 +1,16 @@
+{
+  "name": "tv-scan",
+  "version": "1.0.0",
+  "description": "Scan JustWatch worldwide to find where a movie or TV show is legally streamable.",
+  "type": "module",
+  "bin": {
+    "tv-scan": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
